@@ -64,4 +64,4 @@ cargo +nightly fuzz run decode
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/riya-amemiya/decodin/blob/main/LICENSE)
