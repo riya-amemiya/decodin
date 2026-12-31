@@ -40,7 +40,9 @@ cargo +nightly fuzz run decode -- -runs=100000
 - `Incomplete` is returned only when more bytes can complete the character.
 - `decode` stays small enough to be inlined into the loop of a caller. A rare
   case belongs into `decode_general`.
-- Source files carry no comments. Add one only when the maintainer asks for it.
+- Every public item has a doc comment that says what it returns and when it
+  panics, and the README is the documentation of the crate. Source files carry
+  no other comments. Add one only when the maintainer asks for it.
 - Clippy pedantic passes with `-D warnings`, and no file adds an `#[allow]`.
 - Code, tests, commits, and documentation are in English. Characters outside
   ASCII in tests are written as `\u{...}` escapes.
