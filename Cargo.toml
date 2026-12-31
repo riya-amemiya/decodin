@@ -1,6 +1,6 @@
 [package]
 name = "decodin"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2024"
 description = "UTF-8 decoder that reads one character at a time and tells invalid bytes from incomplete ones, without dependencies"
 license = "MIT"
